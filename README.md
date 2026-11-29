@@ -10,7 +10,7 @@ config-file control. In-app settings UI comes next.
 4. Sideload in Valenced (Plugins -> Install from file), enable it, then fully restart Discord.
 
 ## Test (two stages)
-Logs: `adb logcat -s VoiceChanger`
+Has not been tested and I don't know if it will even work.
 
 Stage 1 (observe only, default `enabled=0`): join a voice channel and unmute. Expect:
   - `patched ...` six times, then `installed`
