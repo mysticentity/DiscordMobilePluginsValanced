@@ -1,0 +1,18 @@
+{
+    "format": 1,
+    "id": "dev.local.voice-changer",
+    "name": "Voice Changer",
+    "description": "Real-time pitch-shift voice effects applied to your microphone before Discord encodes it.",
+    "author": "You",
+    "version": "0.1.0",
+    "dependencies": {
+        "valenced.api": { "version": ">=1 <2" },
+        "discord": { "version": "*" }
+    },
+    "dist": {
+        "android": {
+            "path": "plugin.jar",
+            "class": "dev.local.voicechanger.VoiceChanger"
+        }
+    }
+}
